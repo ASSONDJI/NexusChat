@@ -1,0 +1,14 @@
+openapi: 3.1.0
+info:
+  title: NexusChat API
+  description: API de chat distribué
+  version: 1.0.0
+servers:
+  - url: http://localhost:8080/api/v1
+paths:
+  /health:
+    get:
+      summary: Vérifie la santé du service
+      responses:
+        '200':
+          description: OK
